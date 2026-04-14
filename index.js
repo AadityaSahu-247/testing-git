@@ -3,8 +3,10 @@
 const app = express()
 const port = 4000
 
+const githubData = { "login":"aaditya"}
+
 app.get('/', (req, res) => {
-  res.send('<h2>Hello <h2>')
+  res.send('<h2>Hello </h2>')
 })
 
 app.get('/twitter',(req,res) =>{
@@ -14,6 +16,8 @@ app.get('/twitter',(req,res) =>{
 app.get('/bc',(req,res) =>{
       res.send('bsdk')
 })
+
+app.get('/github',(req,res)=>{res.json(githubData)})
 
 
 app.listen(process.env.PORT, () => {
